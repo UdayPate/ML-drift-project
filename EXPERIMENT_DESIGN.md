@@ -1,3 +1,5 @@
+> **Superseded: this file describes the original synthetic design, which reused rows between retraining and scoring. Current results: RESULTS_SUMMARY.md, notebooks/06b_experiment_v2.ipynb and notebooks/07_results.ipynb. Kept for the audit trail (see report Section VI).**
+
 # Experiment design: retraining strategies under data drift (mid-semester draft)
 
 > **Conceptual design.** Everything marked **PROPOSED** is not implemented and has no results. Claims about our data and model come only from the verified notebooks (`01_EDA`, `02_leakage_review`, `03_baseline_logreg`). Nothing here says that any retraining strategy works better than another; that is what the experiments are for.

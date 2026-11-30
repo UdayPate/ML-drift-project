@@ -1,3 +1,5 @@
+> **Superseded: this file describes the original synthetic design, which reused rows between retraining and scoring. Current results: RESULTS_SUMMARY.md, notebooks/06b_experiment_v2.ipynb and notebooks/07_results.ipynb. Kept for the audit trail (see report Section VI).**
+
 # Drift detection and scenarios: method note and handoff
 
 Person 1's part of the final project. Code: `src/drift.py`, `src/scenarios.py`. Evidence: `notebooks/04_drift_and_scenarios.ipynb`. Tests: `tests/test_drift.py`, `tests/test_scenarios.py`. All settings are in `src/settings.py` and are **PROPOSED, pending team approval** (see `DECISIONS.md`).
