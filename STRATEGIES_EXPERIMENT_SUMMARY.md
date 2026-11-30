@@ -1,3 +1,5 @@
+> **Superseded: this file describes the original synthetic design, which reused rows between retraining and scoring. Current results: RESULTS_SUMMARY.md, notebooks/06b_experiment_v2.ipynb and notebooks/07_results.ipynb. Kept for the audit trail (see report Section VI).**
+
 # Retraining strategies and the full run: method note and handoff
 
 Person 3's part of the final project. Code: `src/strategies.py`. Run: `notebooks/06_experiment.ipynb` → `results/results.csv`. Tests: `tests/test_strategies.py` (17 tests, no dataset needed). All settings are in `src/settings.py` and are **PROPOSED, pending team approval** (see `DECISIONS.md`).
